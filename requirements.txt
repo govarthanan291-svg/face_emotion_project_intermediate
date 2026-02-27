@@ -1,0 +1,9 @@
+opencv-python
+deepface
+tf-keras
+tensorflow-macos
+tensorflow-metal
+matplotlib
+numpy
+keras
+EOF
